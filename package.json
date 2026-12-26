@@ -1,0 +1,16 @@
+{
+  "name": "ladenschluss",
+  "version": "1.0.0",
+  "description": "Dieb gegen Kaufhausdetektiv: Verfolgungsspiel für zwei Handys",
+  "scripts": {
+    "test": "node --test test/core.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test:online": "node test/online.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "type": "module",
+  "private": true
+}
