@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Muss genauso heißen wie der Worker im Cloudflare-Dashboard.
-  "name": "ladenschluss",
+  "name": "ladeanschluss",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public", "binding": "ASSETS" },
